@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe | Specialty Coffee & Patisserie</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+    <!-- Top Bar -->
+    <div class="top-bar bg-espresso text-cream py-2 d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="small fw-light tracking-wide fade-in-element">
+                <i class="fa-solid fa-location-dot me-2 text-terracotta"></i> 45 Coffee Ave, Brew City | Open Mon-Sat:
+                7am - 8pm
+            </div>
+            <div class="small fade-in-element">
+                <a href="#" class="text-cream text-decoration-none me-3 hover-terracotta"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-cream text-decoration-none me-3 hover-terracotta"><i
+                        class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-cream text-decoration-none hover-terracotta"><i
+                        class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="mainNav" class="navbar navbar-expand-lg fixed-top glassmorphism transition-all">
+        <div class="container">
+            <a class="navbar-brand text-espresso font-cinzel fw-bold fs-4 d-flex align-items-center fade-in-left"
+                href="#">
+                LUX<span class="text-terracotta">E</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars text-espresso"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto font-inter fw-medium text-uppercase small tracking-wide fade-in-up">
+                    <li class="nav-item"><a class="nav-link px-4" href="#hero">The Experience</a></li>
+                    <li class="nav-item"><a class="nav-link px-4" href="#products">Our Menu</a></li>
+                    <li class="nav-item"><a class="nav-link px-4" href="#contact">Visit Us</a></li>
+                </ul>
+                <div class="d-none d-lg-block fade-in-right">
+                    <a href="#contact"
+                        class="btn btn-outline-espresso rounded-0 px-4 py-2 font-inter small fw-medium tracking-wide">Contact
+                        Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section position-relative d-flex align-items-center" style="min-height: 100vh;">
+        <!-- Using local absolute files to instantly render images without moving files around -->
+        <div class="hero-bg position-absolute top-0 start-0 w-100 h-100"
+            style="background-image: url('file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/cake_image_1777867492109.png'); background-size: cover; background-position: center; background-attachment: fixed;">
+        </div>
+        <div class="hero-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+
+        <div class="container position-relative z-1">
+            <div class="row min-vh-100 align-items-center justify-content-center text-center">
+                <div class="col-lg-10 col-xl-8 pt-5 mt-5 mt-lg-0">
+                    <div class="badge bg-terracotta text-white fw-medium tracking-wide py-2 px-3 mb-4 rounded-0 fade-in-up mx-auto"
+                        style="animation-delay: 0.2s;">ESTABLISHED 2026</div>
+                    <h1 class="display-2 font-cinzel fw-bold text-white mb-4 lh-sm fade-in-up"
+                        style="animation-delay: 0.4s;">
+                        Artisanal Coffee & <br> <span class="text-terracotta fst-italic">Decadent</span> Cakes
+                    </h1>
+                    <p class="lead font-inter fw-light text-white opacity-75 mb-5 mx-auto fade-in-up"
+                        style="animation-delay: 0.6s; max-width: 600px;">
+                        Experience the perfect blend of ethically sourced coffee and handcrafted bakery delights in a
+                        warm, welcoming ambiance.
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3 fade-in-up"
+                        style="animation-delay: 0.8s;">
+                        <a href="#products"
+                            class="btn btn-terracotta text-white rounded-0 px-5 py-3 font-inter fw-medium tracking-wide text-uppercase shadow-lg hover-lift">Discover
+                            Our Menu</a>
+                        <a href="#contact"
+                            class="btn btn-glass text-white rounded-0 px-5 py-3 font-inter fw-medium tracking-wide text-uppercase hover-lift">Book
+                            a Table</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Excellence Banner -->
+    <div class="bg-cream border-bottom border-light" style="padding-top: 5rem; padding-bottom: 5rem;">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-4 reveal-up">
+                    <i class="fa-solid fa-leaf text-terracotta fs-2 mb-3"></i>
+                    <h5 class="font-cinzel fw-bold text-espresso">Ethically Sourced</h5>
+                    <p class="text-muted font-inter small">Premium single-origin beans directly from farmers.</p>
+                </div>
+                <div class="col-md-4 reveal-up" style="transition-delay: 0.1s;">
+                    <i class="fa-solid fa-fire-burner text-terracotta fs-2 mb-3"></i>
+                    <h5 class="font-cinzel fw-bold text-espresso">Master Roasting</h5>
+                    <p class="text-muted font-inter small">Roasted in house daily to ensure peak flavor profiles.</p>
+                </div>
+                <div class="col-md-4 reveal-up" style="transition-delay: 0.2s;">
+                    <i class="fa-solid fa-cake-candles text-terracotta fs-2 mb-3"></i>
+                    <h5 class="font-cinzel fw-bold text-espresso">Artisanal Bakery</h5>
+                    <p class="text-muted font-inter small">French-inspired patisserie baked fresh every morning.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section bg-cream" style="padding-top: 6rem; padding-bottom: 6rem;">
+        <div class="container">
+            <div class="row mb-5 justify-content-between align-items-end reveal-up">
+                <div class="col-lg-6">
+                    <p class="text-terracotta tracking-wide font-inter fw-semibold text-uppercase mb-2 small">Curated
+                        Selection</p>
+                    <h2 class="display-5 font-cinzel fw-bold text-espresso mb-0">Signature Offerings</h2>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <a href="#"
+                        class="btn btn-link text-espresso text-decoration-none border-bottom border-espresso rounded-0 px-0 pb-1 font-inter fw-medium tracking-wide text-uppercase hover-terracotta-text">View
+                        Full Menu <i class="fa-solid fa-arrow-right-long ms-2"></i></a>
+                </div>
+            </div>
+
+            <div class="row g-5">
+                <!-- Product 1 -->
+                <div class="col-lg-6 reveal-up" style="transition-delay: 0.1s;">
+                    <div
+                        class="product-card group relative bg-white overflow-hidden shadow-elegant h-100 d-flex flex-column">
+                        <div class="product-img-wrapper position-relative overflow-hidden" style="height: 350px;">
+                            <div
+                                class="product-badge position-absolute top-0 start-0 m-4 z-2 bg-terracotta text-white font-inter small fw-bold tracking-wide py-1 px-3">
+                                Bestseller</div>
+                            <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/coffee_image_1777867475609.png"
+                                class="w-100 h-100 object-fit-cover product-img" alt="Iced Caramel Macchiato">
+                            <div class="img-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+                        </div>
+                        <div class="p-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="font-cinzel fw-bold text-espresso mb-0 fs-4">Iced Caramel Macchiato</h3>
+                                <span class="font-inter fw-bold text-terracotta fs-5">$5.50</span>
+                            </div>
+                            <p class="text-muted font-inter fw-light mb-4 flex-grow-1">A harmonious blend of our
+                                signature rich espresso, cold milk, and premium vanilla bean syrup, elegantly finished
+                                with a buttery caramel cascade.</p>
+                            <button
+                                class="btn btn-outline-espresso rounded-0 py-2 font-inter fw-medium tracking-wide text-uppercase w-100 border-2 hover-bg-espresso">Add
+                                to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="col-lg-6 reveal-up" style="transition-delay: 0.2s;">
+                    <div
+                        class="product-card group relative bg-white overflow-hidden shadow-elegant h-100 d-flex flex-column">
+                        <div class="product-img-wrapper position-relative overflow-hidden" style="height: 350px;">
+                            <div
+                                class="product-badge position-absolute top-0 start-0 m-4 z-2 bg-espresso text-white font-inter small fw-bold tracking-wide py-1 px-3">
+                                Chef's Pick</div>
+                            <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/cake_image_1777867492109.png"
+                                class="w-100 h-100 object-fit-cover product-img" alt="Truffle Cake">
+                            <div class="img-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+                        </div>
+                        <div class="p-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="font-cinzel fw-bold text-espresso mb-0 fs-4">Dark Chocolate Truffle</h3>
+                                <span class="font-inter fw-bold text-terracotta fs-5">$6.75</span>
+                            </div>
+                            <p class="text-muted font-inter fw-light mb-4 flex-grow-1">An exquisite multi-layered dark
+                                chocolate sponge enveloped in a silken, glossy French chocolate ganache and dusted with
+                                fine cocoa.</p>
+                            <button
+                                class="btn btn-outline-espresso rounded-0 py-2 font-inter fw-medium tracking-wide text-uppercase w-100 border-2 hover-bg-espresso">Add
+                                to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-6 reveal-up" style="transition-delay: 0.3s;">
+                    <div
+                        class="product-card group relative bg-white overflow-hidden shadow-elegant h-100 d-flex flex-column">
+                        <div class="product-img-wrapper position-relative overflow-hidden" style="height: 350px;">
+                            <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/coffee_image_1777867475609.png"
+                                class="w-100 h-100 object-fit-cover product-img" alt="Single-Origin Pour Over">
+                            <div class="img-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+                        </div>
+                        <div class="p-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="font-cinzel fw-bold text-espresso mb-0 fs-4">Single-Origin Pour Over</h3>
+                                <span class="font-inter fw-bold text-terracotta fs-5">$6.00</span>
+                            </div>
+                            <p class="text-muted font-inter fw-light mb-4 flex-grow-1">A refined cup brewed to
+                                perfection using our V60 method, highlighting the bright acidity and floral notes of our
+                                Ethiopian Yirgacheffe beans.</p>
+                            <button
+                                class="btn btn-outline-espresso rounded-0 py-2 font-inter fw-medium tracking-wide text-uppercase w-100 border-2 hover-bg-espresso">Add
+                                to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-6 reveal-up" style="transition-delay: 0.4s;">
+                    <div
+                        class="product-card group relative bg-white overflow-hidden shadow-elegant h-100 d-flex flex-column">
+                        <div class="product-img-wrapper position-relative overflow-hidden" style="height: 350px;">
+                            <div
+                                class="product-badge position-absolute top-0 start-0 m-4 z-2 bg-espresso text-white font-inter small fw-bold tracking-wide py-1 px-3">
+                                New</div>
+                            <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/cake_image_1777867492109.png"
+                                class="w-100 h-100 object-fit-cover product-img" alt="Classic Almond Croissant">
+                            <div class="img-overlay position-absolute top-0 start-0 w-100 h-100"></div>
+                        </div>
+                        <div class="p-5 d-flex flex-column flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h3 class="font-cinzel fw-bold text-espresso mb-0 fs-4">Classic Almond Croissant</h3>
+                                <span class="font-inter fw-bold text-terracotta fs-5">$5.25</span>
+                            </div>
+                            <p class="text-muted font-inter fw-light mb-4 flex-grow-1">A twice-baked artisan croissant
+                                generously filled with rich almond frangipane, topped with toasted sliced almonds and a
+                                delicate dusting of powdered sugar.</p>
+                            <button
+                                class="btn btn-outline-espresso rounded-0 py-2 font-inter fw-medium tracking-wide text-uppercase w-100 border-2 hover-bg-espresso">Add
+                                to Order</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider -->
+    <section class="banner-divider position-relative text-center d-flex align-items-center justify-content-center"
+        style="background-image: url('file:///C:/Users/LENOVO/.gemini/antigravity/brain/7845223a-3fad-46be-bb9e-7c55ac0a8751/hero_bg_1777867462390.png'); background-attachment: fixed; background-size: cover; background-position: center; padding-top: 8rem; padding-bottom: 8rem;">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-espresso opacity-75"></div>
+        <div class="container position-relative z-1 reveal-up">
+            <i class="fa-solid fa-mug-hot text-terracotta display-4 mb-4"></i>
+            <h2 class="display-5 font-cinzel fw-bold text-white mb-4">A dedication to the craft.</h2>
+            <p class="lead font-inter text-cream opacity-75 max-w-600 mx-auto font-weight-light">Join us every weekend
+                for exclusive pastry drops and limited-batch pour-over specials.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section bg-cream" style="padding-top: 6rem; padding-bottom: 6rem;">
+        <div class="container">
+            <div class="row g-0 bg-white shadow-elegant reveal-up">
+
+                <!-- Contact Info Side -->
+                <div
+                    class="col-lg-5 bg-espresso text-cream p-5 p-xl-6 d-flex flex-column justify-content-between position-relative overflow-hidden">
+                    <!-- Deco Pattern -->
+                    <div class="position-absolute opacity-10 end-0 bottom-0 translate-middle-y me-n5 pe-n5"
+                        style="transform: scale(2);">
+                        <i class="fa-solid fa-leaf display-1"></i>
+                    </div>
+
+                    <div class="position-relative z-1">
+                        <p class="text-terracotta tracking-wide font-inter fw-semibold text-uppercase mb-2 small">Visit
+                            Us</p>
+                        <h2 class="display-6 font-cinzel fw-bold text-white mb-5">Experience Luxe</h2>
+
+                        <div class="contact-item d-flex mb-4 align-items-start">
+                            <i class="fa-solid fa-location-dot text-terracotta fs-5 me-4 mt-1"></i>
+                            <div>
+                                <h6 class="font-inter fw-semibold text-uppercase tracking-wide mb-1 text-white">Location
+                                </h6>
+                                <p class="font-inter fw-light opacity-75 mb-0">45 Coffee Avenue, Suite 100<br>Brew City,
+                                    BC 10294</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item d-flex mb-4 align-items-start">
+                            <i class="fa-solid fa-phone text-terracotta fs-5 me-4 mt-1"></i>
+                            <div>
+                                <h6 class="font-inter fw-semibold text-uppercase tracking-wide mb-1 text-white">Contact
+                                </h6>
+                                <p class="font-inter fw-light opacity-75 mb-0">+1 (555) 789-0123<br>hello@luxebeans.com
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item d-flex mb-5 align-items-start">
+                            <i class="fa-regular fa-clock text-terracotta fs-5 me-4 mt-1"></i>
+                            <div>
+                                <h6 class="font-inter fw-semibold text-uppercase tracking-wide mb-1 text-white">Hours
+                                </h6>
+                                <p class="font-inter fw-light opacity-75 mb-0">Mon - Fri: 7am - 8pm<br>Sat - Sun: 8am -
+                                    9pm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Side -->
+                <div class="col-lg-7 p-5 p-xl-6">
+                    <h3 class="font-cinzel fw-bold text-espresso mb-1">Send an Inquiry</h3>
+                    <p class="text-muted font-inter fw-light mb-5">Questions about catering or events? Drop us a line.
+                    </p>
+
+                    <form
+                        onsubmit="event.preventDefault(); alert('Thank you for reaching out. We will respond shortly.');">
+                        <div class="row g-4 font-inter">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control elegant-input" id="firstName"
+                                        placeholder="First Name" required>
+                                    <label for="firstName" class="text-muted fw-light">First Name</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control elegant-input" id="lastName"
+                                        placeholder="Last Name" required>
+                                    <label for="lastName" class="text-muted fw-light">Last Name</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control elegant-input" id="email"
+                                        placeholder="Email Address" required>
+                                    <label for="email" class="text-muted fw-light">Email Address</label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control elegant-input" id="message" placeholder="Your Message"
+                                        style="height: 120px" required></textarea>
+                                    <label for="message" class="text-muted fw-light">Your Message</label>
+                                </div>
+                            </div>
+                            <div class="col-12 mt-4 text-end">
+                                <button type="submit"
+                                    class="btn btn-terracotta text-white rounded-0 px-5 py-3 font-inter fw-medium tracking-wide text-uppercase hover-lift">Submit
+                                    Details</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-darker text-cream py-5 font-inter">
+        <div class="container border-top border-secondary pt-5">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+                    <h4 class="font-cinzel fw-bold text-white m-0">LUXE</h4>
+                    <p class="small opacity-50 fw-light mt-1 mb-0">Refined Coffee & Patisserie</p>
+                </div>
+                <div class="col-md-4 text-center mb-4 mb-md-0">
+                    <a href="#" class="text-cream text-decoration-none mx-3 hover-terracotta transition-all"><i
+                            class="fa-brands fa-instagram fs-5"></i></a>
+                    <a href="#" class="text-cream text-decoration-none mx-3 hover-terracotta transition-all"><i
+                            class="fa-brands fa-facebook fs-5"></i></a>
+                    <a href="#" class="text-cream text-decoration-none mx-3 hover-terracotta transition-all"><i
+                            class="fa-brands fa-twitter fs-5"></i></a>
+                </div>
+                <div class="col-md-4 text-center text-md-end">
+                    <p class="mb-0 opacity-50 small fw-light text-uppercase tracking-wide">&copy; 2026 Luxe. All Rights
+                        Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar Scrolled Effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('mainNav');
+            const topBar = document.querySelector('.top-bar');
+
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled', 'shadow-sm');
+                navbar.style.top = '0';
+            } else {
+                navbar.classList.remove('scrolled', 'shadow-sm');
+                if (topBar) navbar.style.top = topBar.offsetHeight + 'px';
+            }
+        });
+
+        // Initialize navbar position
+        const topBar = document.querySelector('.top-bar');
+        const navbar = document.getElementById('mainNav');
+        if (topBar && window.scrollY <= 40) {
+            navbar.style.top = topBar.offsetHeight + 'px';
+        }
+
+        // Intersection Observer for Reveal Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-up').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+
+</html>

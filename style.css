@@ -1,0 +1,314 @@
+/* Premium Color Palette */
+:root {
+    --c-espresso: #1a110a;
+    /* Very dark, almost black brown */
+    --c-terracotta: #c27a5d;
+    /* Muted, elegant orange/brown */
+    --c-terracotta-dark: #9e6047;
+    --c-cream: #fcf9f2;
+    /* Off white with warmth */
+    --c-cream-dark: #ece6da;
+    --c-darker: #0d0805;
+    /* Black for footer */
+}
+
+/* Custom Settings */
+.font-cinzel {
+    font-family: 'Cinzel', serif;
+}
+
+.font-inter {
+    font-family: 'Inter', sans-serif;
+}
+
+.tracking-wide {
+    letter-spacing: 0.1em;
+}
+
+.py-6 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.max-w-600 {
+    max-width: 600px;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    color: var(--c-espresso);
+    background-color: var(--c-cream);
+}
+
+/* Color Overrides */
+.bg-espresso {
+    background-color: var(--c-espresso) !important;
+}
+
+.bg-cream {
+    background-color: var(--c-cream) !important;
+}
+
+.bg-terracotta {
+    background-color: var(--c-terracotta) !important;
+}
+
+.bg-darker {
+    background-color: var(--c-darker) !important;
+}
+
+.text-espresso {
+    color: var(--c-espresso) !important;
+}
+
+.text-terracotta {
+    color: var(--c-terracotta) !important;
+}
+
+.text-cream {
+    color: var(--c-cream) !important;
+}
+
+/* Buttons & Links */
+.btn-terracotta {
+    background-color: var(--c-terracotta);
+    border-color: var(--c-terracotta);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.btn-terracotta:hover {
+    background-color: var(--c-terracotta-dark);
+    border-color: var(--c-terracotta-dark);
+}
+
+.btn-glass {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.4s ease;
+}
+
+.btn-glass:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.btn-outline-espresso {
+    color: var(--c-espresso);
+    border-color: var(--c-espresso);
+    transition: all 0.4s ease;
+}
+
+.btn-outline-espresso:hover,
+.hover-bg-espresso:hover {
+    background-color: var(--c-espresso);
+    color: var(--c-cream);
+}
+
+.hover-terracotta {
+    transition: color 0.3s ease;
+}
+
+.hover-terracotta:hover {
+    color: var(--c-terracotta) !important;
+}
+
+.hover-terracotta-text:hover {
+    color: var(--c-terracotta) !important;
+    border-color: var(--c-terracotta) !important;
+}
+
+.hover-lift {
+    transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), box-shadow 0.4s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation */
+.transition-all {
+    transition: all 0.4s ease;
+}
+
+.glassmorphism {
+    background: rgba(252, 249, 242, 0.8) !important;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.navbar.scrolled {
+    background: rgba(255, 255, 255, 0.95) !important;
+}
+
+.navbar-nav .nav-link {
+    color: var(--c-espresso) !important;
+    position: relative;
+    opacity: 0.8;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    opacity: 1;
+}
+
+.navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    background: var(--c-terracotta);
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: 50%;
+}
+
+/* Hero overlays */
+.hero-overlay {
+    background: linear-gradient(to right, rgba(26, 17, 10, 0.9) 0%, rgba(26, 17, 10, 0.4) 100%);
+}
+
+/* Products Components */
+.shadow-elegant {
+    box-shadow: 0 20px 40px rgba(26, 17, 10, 0.06);
+}
+
+.product-img {
+    transition: transform 1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.05);
+}
+
+.img-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* Form Styles */
+.elegant-input {
+    border: none;
+    border-bottom: 1px solid rgba(26, 17, 10, 0.2);
+    border-radius: 0;
+    background: transparent !important;
+    padding-left: 0;
+    padding-right: 0;
+    box-shadow: none !important;
+    transition: all 0.3s;
+}
+
+.elegant-input:focus {
+    border-color: var(--c-terracotta);
+}
+
+.form-floating label {
+    padding-left: 0;
+}
+
+.elegant-input:focus~label,
+.elegant-input:not(:placeholder-shown)~label {
+    color: var(--c-terracotta) !important;
+    transform: scale(0.85) translateY(-1rem) translateX(0);
+}
+
+/* Loading Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+.fade-in-left {
+    animation: fadeInLeft 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+.fade-in-right {
+    animation: fadeInRight 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+    opacity: 0;
+}
+
+.fade-in-element {
+    animation: fadeIn 1.5s ease forwards;
+    opacity: 0;
+}
+
+/* Scroll Reveal */
+.reveal-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.reveal-up.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    #mainNav {
+        top: 0 !important;
+    }
+
+    .navbar-collapse {
+        background: white;
+        padding: 20px;
+        margin-top: 15px;
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+}
